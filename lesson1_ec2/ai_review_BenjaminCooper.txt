@@ -1,0 +1,25 @@
+AI used = ?
+Conversation share link = ? (or "see ai_review_transcript_BenjaminCooper")
+
+Q1: (the question you asked)
+AI's answer, in my own words:
+How I checked it (ran a command, re-read the runbook, asked my spotter, etc.):
+
+Q2:
+AI's answer, in my own words:
+How I checked it:
+
+Q3:
+AI's answer, in my own words:
+How I checked it:
+
+Q4:
+AI's answer, in my own words:
+How I checked it:
+
+Q5:
+AI's answer, in my own words:
+How I checked it:
+
+Where the AI was wrong, vague, or out of date:
+(at least one example, and how you found out)

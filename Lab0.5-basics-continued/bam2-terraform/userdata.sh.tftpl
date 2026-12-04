@@ -1,0 +1,19 @@
+#!/bin/bash
+set -euxo pipefail
+
+dnf install -y git
+
+cd /home/ec2-user
+if [ ! -d SEIR-Foundations ]; then
+  sudo -u ec2-user -H git clone https://github.com/BalericaAI/SEIR-Foundations.git
+fi
+
+sudo -u ec2-user -H bash /home/ec2-user/SEIR-Foundations/module1/lesson1_ec2/API/install/install.sh
+
+cat > /etc/profile.d/balerica-bedrock.sh <<'EOF'
+export AWS_REGION=${aws_region}
+export BEDROCK_MODEL_ID=${bedrock_model_id}
+EOF
+chmod 644 /etc/profile.d/balerica-bedrock.sh
+
+echo "BALERICA USER DATA FINISHED"

@@ -1,0 +1,15 @@
+Spotter = ?   (the person who spots YOU)
+5 things my spotter learned while working on the lab / homework:
+1. ?
+2. ?
+3. ?
+4. ?
+5. ?
+
+I am the spotter for = ?   (the person YOU spot)
+5 things I learned that I shared with them:
+1. ?
+2. ?
+3. ?
+4. ?
+5. ?
